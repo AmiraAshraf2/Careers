@@ -1,0 +1,59 @@
+.nav-container{
+    width: 70vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+
+}
+
+.nav-links-container{
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.nav-links-container ul{
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links-container a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav-links-container a:hover{
+    
+    color: var(--secondary);
+}
+
+.button-container{
+    display: flex;
+    gap: 20px;
+}
+
+.button-container button{
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 10px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 8px;
+}
+
+.regis-btn{
+    background-color: transparent;
+    text-decoration: underline;
+    color: var(--secondary);
+}
+
+.login-btn{
+    background-color: var(--secondary);
+    color: white;
+}
+

@@ -1,0 +1,30 @@
+.heroSection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70vw;
+    margin: auto;
+    margin-top: 30px;
+}
+.heroHeading{
+    width: 65%;
+    font-size: 48px;
+    color: #275C45;
+}
+
+.heroParagra{
+    width: 50%;
+    font-size: 18px;
+    color: #727272;
+}
+.secendText{
+    color: var(--secondary);
+}
+
+.heroimg{
+    width: 70%;
+}
+
+.heroimg img{
+    width: 100%;
+}
